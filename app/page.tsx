@@ -1104,6 +1104,98 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
         <span>WhatsApp Us</span>
       </a>
 
+      
+      {/* FREQUENTLY ASKED QUESTIONS */}
+      <section id="faq" className="bg-[#f4f7fa] px-6 py-24 text-[#101d35]">
+        <div className="mx-auto max-w-4xl">
+          <div className="text-center">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#26c6a0]">
+              Got Questions?
+            </p>
+
+            <h2 className="mt-4 text-3xl font-black md:text-5xl">
+              Frequently Asked Questions
+            </h2>
+
+            <p className="mx-auto mt-5 max-w-2xl leading-7 text-[#526174]">
+              Find answers to common questions about our services,
+              pricing and working with KLYRO Digital Studio.
+            </p>
+          </div>
+
+          <div className="mt-12 space-y-4">
+            {[
+              {
+                question: "How long does it take to build a website?",
+                answer:
+                  "Delivery time depends on the size and requirements of your project. We will discuss the expected timeline with you before work begins.",
+              },
+              {
+                question: "How do I make payment?",
+                answer:
+                  "Payment arrangements will be agreed upon before your project starts. Your project requirements and payment terms will be clearly communicated.",
+              },
+              {
+                question: "Can I request changes to my website?",
+                answer:
+                  "Yes. We discuss your preferred design and requirements before development. Revisions are handled according to the scope agreed for your package.",
+              },
+              {
+                question: "Are domain and hosting included?",
+                answer:
+                  "Domain registration and hosting costs are charged separately where applicable. We can help you arrange the necessary services for your website.",
+              },
+              {
+                question: "Is monthly website maintenance compulsory?",
+                answer:
+                  "No. Monthly maintenance is optional but strongly recommended to help keep your website updated and running smoothly.",
+              },
+              {
+                question: "Can you manage my business social media?",
+                answer:
+                  "Yes. KLYRO offers social media management packages starting from ₦40,000 per month. Contact us to discuss your business needs.",
+              },
+              {
+                question: "How do I get started?",
+                answer:
+                  "Simply contact us through WhatsApp or email. Tell us about your business and what you need, and we will guide you through the next steps.",
+              },
+            ].map((faq, index) => (
+              <details
+                key={index}
+                className="group rounded-xl border border-slate-200 bg-white p-6 shadow-sm"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">
+                  <span>{faq.question}</span>
+                  <span className="text-xl text-[#26c6a0] transition-transform group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+
+                <p className="mt-4 leading-7 text-[#526174]">
+                  {faq.answer}
+                </p>
+              </details>
+            ))}
+          </div>
+
+          <div className="mt-12 text-center">
+            <p className="text-[#526174]">
+              Still have questions? We are happy to help.
+            </p>
+
+            <a
+              href="https://wa.me/2349131927843"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex rounded-full bg-[#26c6a0] px-8 py-4 font-bold text-[#101d35] transition hover:bg-[#20b18e]"
+            >
+              Chat With Us
+            </a>
+          </div>
+        </div>
+      </section>
+
       <footer className="bg-[#0b1528] px-6 py-8 text-center text-sm text-slate-400">
         <p>© 2026 KLYRO Digital Studio. All rights reserved.</p>
         <p className="mt-2 text-slate-500">Build smarter. Grow faster.</p>
