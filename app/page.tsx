@@ -128,7 +128,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
       onClick={() => setMenuOpen(!menuOpen)}
       aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
       aria-expanded={menuOpen}
-      className="flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white transition hover:bg-slate-100 md:hidden"
+      className="flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white transition hover:bg-slate-100 lg:hidden"
     >
       <span className={`h-0.5 w-6 bg-[#101d35] transition-all ${menuOpen ? "translate-y-2 rotate-45" : ""}`} />
       <span className={`h-0.5 w-6 bg-[#101d35] transition-all ${menuOpen ? "opacity-0" : ""}`} />
@@ -139,7 +139,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
 
   {/* MOBILE DROPDOWN */}
   <div
-    className={`overflow-hidden border-t border-slate-100 bg-white transition-all duration-300 md:hidden ${
+    className={`overflow-hidden border-t border-slate-100 bg-white transition-all duration-300 lg:hidden ${
       menuOpen ? "max-h-[36rem] opacity-100" : "max-h-0 opacity-0"
     }`}
   >
