@@ -324,7 +324,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
             <div className="rounded-3xl bg-white p-8 text-[#101d35]">
               <h3 className="text-xl font-extrabold">Starter Website</h3>
               <p className="mt-3 text-sm text-slate-500">For new and small businesses.</p>
-              <p className="mt-7 text-4xl font-black">₦50,000</p>
+              <p className="mt-7 text-4xl font-black">₦75,000</p>
               <p className="mt-2 text-sm text-slate-500">Starting price · Per project</p>
               <ul className="mt-8 space-y-4 text-sm">
                 <li>✓ Professional landing page</li>
@@ -345,7 +345,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
               </span>
               <h3 className="mt-7 text-xl font-extrabold">Business Website</h3>
               <p className="mt-3 text-sm text-slate-300">For growing businesses and brands.</p>
-              <p className="mt-7 text-4xl font-black">₦100,000</p>
+              <p className="mt-7 text-4xl font-black">₦150,000</p>
               <p className="mt-2 text-sm text-slate-400">Starting price · Per project</p>
               <ul className="mt-8 space-y-4 text-sm text-slate-200">
                 <li>✓ Multiple website pages</li>
@@ -364,7 +364,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
             <div className="rounded-3xl bg-white p-8 text-[#101d35]">
               <h3 className="text-xl font-extrabold">Growth Package</h3>
               <p className="mt-3 text-sm text-slate-500">For businesses seeking a stronger online presence.</p>
-              <p className="mt-7 text-4xl font-black">₦150,000</p>
+              <p className="mt-7 text-4xl font-black">₦250,000</p>
               <p className="mt-2 text-sm text-slate-500">Starting price · Per project</p>
               <ul className="mt-8 space-y-4 text-sm">
                 <li>✓ Business website</li>
@@ -383,6 +383,52 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
 
           <div className="mt-10 rounded-2xl border border-white/10 bg-white/5 p-7 text-center">
             <h3 className="text-xl font-bold">Social Media Management</h3>
+
+          {/* OPTIONAL MONTHLY WEBSITE MAINTENANCE */}
+          <div className="mt-10 rounded-2xl border border-[#26c6a0]/30 bg-[#1b2c49] p-7 md:p-9">
+            <div className="text-center">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#26c6a0]">
+                Optional Add-on Service
+              </span>
+
+              <h3 className="mt-4 text-2xl font-black md:text-3xl">
+                Monthly Website Maintenance
+              </h3>
+
+              <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-300">
+                Keep your website secure, updated and running smoothly
+                with KLYRO's monthly maintenance service. This service
+                is optional and can be added to any website package.
+              </p>
+            </div>
+
+            <div className="mt-8 grid gap-5 md:grid-cols-3">
+              {[
+                { name: "Starter Website", price: "₦15,000" },
+                { name: "Business Website", price: "₦25,000" },
+                { name: "Growth Package", price: "₦40,000" },
+              ].map((plan) => (
+                <div
+                  key={plan.name}
+                  className="rounded-2xl border border-white/10 bg-[#101d35] p-6 text-center"
+                >
+                  <h4 className="font-bold">{plan.name}</h4>
+                  <p className="mt-4 text-3xl font-black text-[#26c6a0]">
+                    {plan.price}
+                  </p>
+                  <p className="mt-1 text-sm text-slate-400">
+                    Per month
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <p className="mt-7 text-center text-xs leading-6 text-slate-400">
+              Domain registration, hosting renewals and major website
+              redesigns are charged separately where applicable.
+            </p>
+          </div>
+          
             <p className="mt-3 text-slate-300">Monthly management packages starting from ₦40,000.</p>
             <a href="https://wa.me/2349131927843?text=Hello%20KLYRO,%20I%20want%20to%20know%20about%20social%20media%20management."
               target="_blank" rel="noopener noreferrer"
@@ -786,6 +832,74 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
       capabilities. They are not representations of actual client businesses.
     </p>
 
+  </div>
+</section>
+
+<section className="bg-[#f4f7fa] px-6 py-24">
+  <div className="mx-auto max-w-7xl">
+    <div className="text-center">
+      <span className="text-sm font-bold uppercase tracking-[0.2em] text-[#159b7b]">
+        The KLYRO Difference
+      </span>
+
+      <h2 className="mt-4 text-3xl font-black text-[#101d35] md:text-5xl">
+        What You Can Expect From Us.
+      </h2>
+
+      <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-600">
+        Every project deserves attention, creativity and a clear focus
+        on helping your business build a stronger online presence.
+      </p>
+    </div>
+
+    <div className="mt-14 grid gap-6 md:grid-cols-3">
+      {[
+        {
+          icon: "✦",
+          title: "Professional Quality",
+          description:
+            "Thoughtful designs that present your business with confidence and credibility.",
+        },
+        {
+          icon: "✓",
+          title: "Clear Communication",
+          description:
+            "A straightforward process that keeps you informed as your project develops.",
+        },
+        {
+          icon: "↗",
+          title: "Growth Focused",
+          description:
+            "Digital solutions designed around your business goals and customer needs.",
+        },
+      ].map((item) => (
+        <div
+          key={item.title}
+          className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition hover:-translate-y-2 hover:shadow-xl"
+        >
+          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#e5faf4] text-2xl font-black text-[#159b7b]">
+            {item.icon}
+          </div>
+
+          <h3 className="mt-6 text-xl font-extrabold text-[#101d35]">
+            {item.title}
+          </h3>
+
+          <p className="mt-3 leading-7 text-slate-600">
+            {item.description}
+          </p>
+        </div>
+      ))}
+    </div>
+
+    <div className="mt-12 text-center">
+      <a
+        href="#contact"
+        className="inline-block rounded-full bg-[#101d35] px-9 py-4 font-bold text-white transition hover:bg-[#26c6a0] hover:text-[#101d35]"
+      >
+        Let's Work Together →
+      </a>
+    </div>
   </div>
 </section>
 
