@@ -1105,6 +1105,95 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
       </a>
 
       
+
+      {/* WHY CHOOSE KLYRO */}
+      <section id="why-choose-us" className="bg-[#101d35] px-6 py-24 text-white">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#26c6a0]">
+              The KLYRO Advantage
+            </p>
+
+            <h2 className="mt-4 text-3xl font-black md:text-5xl">
+              Why Choose KLYRO?
+            </h2>
+
+            <p className="mt-5 leading-7 text-slate-300">
+              We combine creativity, technology and a business-focused
+              approach to help your brand build a stronger digital presence.
+            </p>
+          </div>
+
+          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                icon: "🎨",
+                title: "Professional Design",
+                description:
+                  "Clean, modern and attractive designs that reflect your brand and help build customer trust.",
+              },
+              {
+                icon: "📱",
+                title: "Mobile-Friendly Websites",
+                description:
+                  "Responsive websites designed to work smoothly across phones, tablets and desktop devices.",
+              },
+              {
+                icon: "🎯",
+                title: "Business-Focused Solutions",
+                description:
+                  "We focus on your business goals and create digital solutions that serve your customers.",
+              },
+              {
+                icon: "🤝",
+                title: "Clear Communication",
+                description:
+                  "We keep you informed throughout your project and make sure expectations are clear.",
+              },
+              {
+                icon: "⚡",
+                title: "Reliable Delivery",
+                description:
+                  "We work with an agreed project scope and timeline, keeping quality and usability in focus.",
+              },
+              {
+                icon: "🛠️",
+                title: "Ongoing Support",
+                description:
+                  "Optional maintenance and support services help you keep your website updated after launch.",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="rounded-2xl border border-white/10 bg-white/5 p-7 transition hover:-translate-y-1 hover:border-[#26c6a0]/50 hover:bg-white/10"
+              >
+                <span className="text-3xl">{item.icon}</span>
+
+                <h3 className="mt-6 text-xl font-bold">
+                  {item.title}
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-slate-300">
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-14 text-center">
+            <a
+              href="https://wa.me/2349131927843"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex rounded-full bg-[#26c6a0] px-8 py-4 font-bold text-[#101d35] transition hover:bg-[#20b18e]"
+            >
+              Work With KLYRO
+            </a>
+          </div>
+        </div>
+      </section>
+
+
       {/* HOW IT WORKS */}
       <section id="how-it-works" className="bg-white px-6 py-24 text-[#101d35]">
         <div className="mx-auto max-w-6xl">
