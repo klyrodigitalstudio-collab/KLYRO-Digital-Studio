@@ -368,86 +368,396 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
         </div>
       </section>
 
-      <section id="portfolio" className="bg-white px-6 py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="max-w-2xl">
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-[#159b7b]">Our Portfolio</span>
-            <h2 className="mt-4 text-4xl font-black md:text-5xl">Ideas brought to life.</h2>
-            <p className="mt-5 leading-8 text-slate-600">
-              Explore sample digital projects showing how we can help different
-              businesses build a stronger online presence.
+      
+<section id="portfolio" className="bg-white px-6 py-28">
+  <div className="mx-auto max-w-7xl">
+
+    {/* SECTION INTRODUCTION */}
+    <div className="mx-auto max-w-3xl text-center">
+      <span className="inline-flex rounded-full border border-[#26c6a0]/30 bg-[#26c6a0]/10 px-5 py-2 text-xs font-bold uppercase tracking-[0.2em] text-[#159b7b]">
+        Our Portfolio
+      </span>
+
+      <h2 className="mt-6 text-4xl font-black leading-tight tracking-tight md:text-6xl">
+        Digital experiences designed to make businesses stand out.
+      </h2>
+
+      <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-600 md:text-lg">
+        At KLYRO Digital Studio, we believe every business deserves a
+        professional online presence. Explore our website concepts and
+        discover how thoughtful design, useful features and modern
+        technology can help businesses connect with more customers.
+      </p>
+    </div>
+
+    {/* PORTFOLIO PROJECTS */}
+    <div className="mt-20 space-y-20">
+
+      {/* PROJECT 01 - RESTAURANT */}
+      <article className="grid overflow-hidden rounded-[2rem] border border-slate-200 bg-[#f8f5f0] shadow-sm transition duration-300 hover:shadow-xl lg:grid-cols-2">
+
+        <div className="relative min-h-[360px] overflow-hidden bg-[#6f412b]">
+          <div
+            className="absolute inset-0 bg-cover bg-center transition duration-700 hover:scale-105"
+            style={{
+              backgroundImage:
+                "url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=90')",
+            }}
+          />
+
+          <div className="absolute inset-0 bg-gradient-to-t from-[#24150e]/90 via-[#24150e]/20 to-transparent" />
+
+          <div className="absolute left-6 top-6 rounded-full bg-white/90 px-5 py-2 text-xs font-bold uppercase tracking-wider text-[#713d20]">
+            Demo Project 01
+          </div>
+
+          <div className="absolute bottom-8 left-8 right-8 text-white">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-orange-200">
+              Restaurant & Hospitality
+            </p>
+            <h3 className="mt-3 text-5xl font-black tracking-widest">
+              THE TABLE
+            </h3>
+            <p className="mt-3 max-w-sm text-sm leading-7 text-white/80">
+              Good food. Great moments. An online experience
+              created for food lovers.
             </p>
           </div>
+        </div>
 
-          <div className="mt-14 grid gap-8 md:grid-cols-3">
-            <article className="overflow-hidden rounded-3xl border border-slate-200 bg-[#f4f7fa]">
-              <div className="flex h-56 items-center justify-center bg-[#ead9c5] p-8">
-                <div className="w-full rounded-2xl bg-white p-6 text-center shadow-lg">
-                  <span className="text-3xl">🍽️</span>
-                  <h3 className="mt-3 text-2xl font-black text-[#713d20]">THE TABLE</h3>
-                  <p className="mt-2 text-sm text-slate-500">Good food. Great moments.</p>
-                  <span className="mt-4 inline-block rounded-full bg-[#713d20] px-5 py-2 text-xs font-bold text-white">VIEW MENU</span>
-                </div>
-              </div>
-              <div className="p-7">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#159b7b]">Demo Project 01</span>
-                <h3 className="mt-3 text-xl font-extrabold">Restaurant Website</h3>
-                <p className="mt-3 leading-7 text-slate-600">A sample restaurant website concept with menu presentation and customer enquiry features.</p>
-                <a
-                 href="/portfolio/restaurant"
-                   className="mt-5 inline-block rounded-full bg-[#101d35] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#159b7b]"
-                   >
-                      View Live Demo →
-                </a>
-              </div>
-            </article>
+        <div className="flex flex-col justify-center p-8 md:p-12">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#159b7b]">
+            Website Design
+          </span>
 
-            <article className="overflow-hidden rounded-3xl border border-slate-200 bg-[#f4f7fa]">
-              <div className="flex h-56 items-center justify-center bg-[#c9d9e8] p-8">
-                <div className="w-full rounded-2xl bg-[#172b45] p-6 text-center text-white shadow-lg">
-                  <span className="text-3xl">🏙️</span>
-                  <h3 className="mt-3 text-2xl font-black">NORTHSTAR</h3>
-                  <p className="mt-2 text-sm text-slate-300">Find your perfect home.</p>
-                  <span className="mt-4 inline-block rounded-full bg-[#26c6a0] px-5 py-2 text-xs font-bold text-[#101d35]">EXPLORE HOMES</span>
-                </div>
-              </div>
-              <div className="p-7">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#159b7b]">Demo Project 02</span>
-                <h3 className="mt-3 text-xl font-extrabold">Real Estate Website</h3>
-                <p className="mt-3 leading-7 text-slate-600">A property business concept with property highlights and enquiry-focused presentation.</p>
-                <a
-                 href="/portfolio/real-estate"
-                 className="mt-5 inline-block rounded-full bg-[#101d35] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#159b7b]"
-                 >
-                    View Live Demo →
-                </a>
-              </div>
-            </article>
+          <h3 className="mt-4 text-3xl font-black">
+            Restaurant Website
+          </h3>
 
-            <article className="overflow-hidden rounded-3xl border border-slate-200 bg-[#f4f7fa]">
-              <div className="flex h-56 items-center justify-center bg-[#ead8e4] p-8">
-                <div className="w-full rounded-2xl bg-white p-6 text-center shadow-lg">
-                  <span className="text-3xl">💇🏽‍♀️</span>
-                  <h3 className="mt-3 text-2xl font-black tracking-widest text-[#854d70]">BLUSH</h3>
-                  <p className="mt-2 text-sm text-slate-500">Beauty begins here.</p>
-                  <span className="mt-4 inline-block rounded-full bg-[#854d70] px-5 py-2 text-xs font-bold text-white">BOOK AN APPOINTMENT</span>
-                </div>
-              </div>
-              <div className="p-7">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#159b7b]">Demo Project 03</span>
-                <h3 className="mt-3 text-xl font-extrabold">Salon Business Design</h3>
-                <p className="mt-3 leading-7 text-slate-600">A beauty brand concept with service presentation and appointment enquiry features.</p>
-                <a
-                 href="/portfolio/salon"
-                 className="mt-5 inline-block rounded-full bg-[#101d35] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#159b7b]"
-                >
-                    View Live Demo →
-                </a>
-              </div>
-            </article>
+          <p className="mt-5 leading-8 text-slate-600">
+            A modern restaurant website concept designed to showcase
+            delicious meals, communicate the restaurant's identity and
+            make it easier for customers to explore the menu and make
+            enquiries.
+          </p>
+
+          <div className="mt-8">
+            <h4 className="text-sm font-extrabold uppercase tracking-wider">
+              Key Features
+            </h4>
+
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+              {[
+                "Beautiful food presentation",
+                "Digital menu section",
+                "Restaurant information",
+                "Customer enquiry options",
+                "Mobile-friendly layout",
+                "WhatsApp contact integration",
+              ].map((feature) => (
+                <li key={feature} className="flex items-start gap-3 text-sm text-slate-600">
+                  <span className="mt-0.5 font-black text-[#159b7b]">✓</span>
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a
+              href="/portfolio/restaurant"
+              className="inline-flex items-center gap-3 rounded-full bg-[#101d35] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#159b7b]"
+            >
+              Explore Live Demo
+              <span>→</span>
+            </a>
+
+            <a
+              href="https://wa.me/2349131927843?text=Hello%20KLYRO,%20I%20am%20interested%20in%20a%20restaurant%20website."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded-full border border-[#101d35] px-7 py-4 text-sm font-bold text-[#101d35] transition hover:bg-[#101d35] hover:text-white"
+            >
+              Build Something Similar
+            </a>
           </div>
         </div>
-      </section>
+      </article>
+
+      {/* PROJECT 02 - REAL ESTATE */}
+      <article className="grid overflow-hidden rounded-[2rem] border border-slate-200 bg-[#f2f6fa] shadow-sm transition duration-300 hover:shadow-xl lg:grid-cols-2">
+
+        <div className="relative min-h-[360px] overflow-hidden bg-[#243d58] lg:order-2">
+          <div
+            className="absolute inset-0 bg-cover bg-center transition duration-700 hover:scale-105"
+            style={{
+              backgroundImage:
+                "url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=90')",
+            }}
+          />
+
+          <div className="absolute inset-0 bg-gradient-to-t from-[#101d35]/95 via-[#101d35]/25 to-transparent" />
+
+          <div className="absolute left-6 top-6 rounded-full bg-[#26c6a0] px-5 py-2 text-xs font-bold uppercase tracking-wider text-[#101d35]">
+            Demo Project 02
+          </div>
+
+          <div className="absolute bottom-8 left-8 right-8 text-white">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#26c6a0]">
+              Real Estate & Properties
+            </p>
+            <h3 className="mt-3 text-5xl font-black tracking-wider">
+              NORTHSTAR
+            </h3>
+            <p className="mt-3 max-w-sm text-sm leading-7 text-white/80">
+              Find your perfect home. Discover properties
+              through a better digital experience.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-col justify-center p-8 md:p-12 lg:order-1">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#159b7b]">
+            Website Design
+          </span>
+
+          <h3 className="mt-4 text-3xl font-black">
+            Real Estate Website
+          </h3>
+
+          <p className="mt-5 leading-8 text-slate-600">
+            A professional property website concept created for real
+            estate agencies and property businesses. It presents
+            available properties in an organised way and gives
+            prospective buyers an easier way to find and enquire
+            about properties.
+          </p>
+
+          <div className="mt-8">
+            <h4 className="text-sm font-extrabold uppercase tracking-wider">
+              Key Features
+            </h4>
+
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+              {[
+                "Property listing display",
+                "Property search functionality",
+                "Category filtering",
+                "Property price information",
+                "Detailed property cards",
+                "Customer enquiry integration",
+              ].map((feature) => (
+                <li key={feature} className="flex items-start gap-3 text-sm text-slate-600">
+                  <span className="mt-0.5 font-black text-[#159b7b]">✓</span>
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a
+              href="/portfolio/real-estate"
+              className="inline-flex items-center gap-3 rounded-full bg-[#101d35] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#159b7b]"
+            >
+              Explore Live Demo
+              <span>→</span>
+            </a>
+
+            <a
+              href="https://wa.me/2349131927843?text=Hello%20KLYRO,%20I%20am%20interested%20in%20a%20real%20estate%20website."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded-full border border-[#101d35] px-7 py-4 text-sm font-bold text-[#101d35] transition hover:bg-[#101d35] hover:text-white"
+            >
+              Build Something Similar
+            </a>
+          </div>
+        </div>
+      </article>
+
+      {/* PROJECT 03 - SALON */}
+      <article className="grid overflow-hidden rounded-[2rem] border border-slate-200 bg-[#faf5f8] shadow-sm transition duration-300 hover:shadow-xl lg:grid-cols-2">
+
+        <div className="relative min-h-[360px] overflow-hidden bg-[#854d70]">
+          <div
+            className="absolute inset-0 bg-cover bg-center transition duration-700 hover:scale-105"
+            style={{
+              backgroundImage:
+                "url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=90')",
+            }}
+          />
+
+          <div className="absolute inset-0 bg-gradient-to-t from-[#321c2b]/95 via-[#542e43]/25 to-transparent" />
+
+          <div className="absolute left-6 top-6 rounded-full bg-white/90 px-5 py-2 text-xs font-bold uppercase tracking-wider text-[#854d70]">
+            Demo Project 03
+          </div>
+
+          <div className="absolute bottom-8 left-8 right-8 text-white">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-pink-200">
+              Beauty & Lifestyle
+            </p>
+            <h3 className="mt-3 text-6xl font-black tracking-[0.2em]">
+              BLUSH
+            </h3>
+            <p className="mt-3 max-w-sm text-sm leading-7 text-white/80">
+              Beauty begins with you. A stylish online presence
+              for modern beauty businesses.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-col justify-center p-8 md:p-12">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#159b7b]">
+            Website Design
+          </span>
+
+          <h3 className="mt-4 text-3xl font-black">
+            Salon & Beauty Website
+          </h3>
+
+          <p className="mt-5 leading-8 text-slate-600">
+            An elegant beauty business website concept designed to
+            highlight salon services, communicate the brand's style
+            and help potential customers discover available
+            treatments and make appointment enquiries.
+          </p>
+
+          <div className="mt-8">
+            <h4 className="text-sm font-extrabold uppercase tracking-wider">
+              Key Features
+            </h4>
+
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+              {[
+                "Elegant website design",
+                "Beauty service presentation",
+                "Service and pricing display",
+                "Photo gallery",
+                "Appointment enquiry options",
+                "WhatsApp integration",
+              ].map((feature) => (
+                <li key={feature} className="flex items-start gap-3 text-sm text-slate-600">
+                  <span className="mt-0.5 font-black text-[#159b7b]">✓</span>
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a
+              href="/portfolio/salon"
+              className="inline-flex items-center gap-3 rounded-full bg-[#101d35] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#159b7b]"
+            >
+              Explore Live Demo
+              <span>→</span>
+            </a>
+
+            <a
+              href="https://wa.me/2349131927843?text=Hello%20KLYRO,%20I%20am%20interested%20in%20a%20salon%20website."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded-full border border-[#101d35] px-7 py-4 text-sm font-bold text-[#101d35] transition hover:bg-[#101d35] hover:text-white"
+            >
+              Build Something Similar
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    {/* PORTFOLIO VALUE SECTION */}
+    <div className="mt-24 rounded-[2rem] bg-[#101d35] px-8 py-14 text-white md:px-14">
+      <div className="grid items-center gap-10 md:grid-cols-2">
+
+        <div>
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#26c6a0]">
+            More Than Just Design
+          </span>
+
+          <h3 className="mt-5 text-3xl font-black leading-tight md:text-4xl">
+            Your website should work as hard as your business does.
+          </h3>
+
+          <p className="mt-5 leading-8 text-slate-300">
+            We focus on creating digital experiences that are
+            attractive, easy to navigate and built around the
+            needs of your customers. From the first impression
+            to the final enquiry, every detail matters.
+          </p>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2">
+          {[
+            ["01", "Modern Design", "Clean layouts that represent your brand professionally."],
+            ["02", "Mobile Responsive", "Experiences designed to work across different screen sizes."],
+            ["03", "Customer Focused", "Clear information and easy ways for customers to reach you."],
+            ["04", "Business Growth", "Digital foundations that support your business goals."],
+          ].map(([number, title, description]) => (
+            <div
+              key={number}
+              className="rounded-2xl border border-white/10 bg-white/5 p-6"
+            >
+              <span className="text-sm font-black text-[#26c6a0]">
+                {number}
+              </span>
+              <h4 className="mt-3 font-extrabold">{title}</h4>
+              <p className="mt-2 text-sm leading-6 text-slate-400">
+                {description}
+              </p>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </div>
+
+    {/* FINAL CALL TO ACTION */}
+    <div className="mt-24 text-center">
+      <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#159b7b]">
+        Have a Project in Mind?
+      </span>
+
+      <h3 className="mx-auto mt-5 max-w-3xl text-3xl font-black leading-tight md:text-5xl">
+        Let's create a digital experience for your business.
+      </h3>
+
+      <p className="mx-auto mt-5 max-w-xl leading-8 text-slate-600">
+        Whether you run a restaurant, property business, salon,
+        retail store or growing brand, KLYRO can help you build
+        a professional online presence.
+      </p>
+
+      <div className="mt-9 flex flex-wrap justify-center gap-4">
+        <a
+          href="#contact"
+          className="rounded-full bg-[#26c6a0] px-9 py-4 font-bold text-[#101d35] transition hover:bg-[#101d35] hover:text-white"
+        >
+          Start Your Project →
+        </a>
+
+        <a
+          href="https://wa.me/2349131927843?text=Hello%20KLYRO%20Digital%20Studio,%20I%20would%20like%20to%20discuss%20a%20website%20project."
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-full border border-[#101d35] px-9 py-4 font-bold text-[#101d35] transition hover:bg-[#101d35] hover:text-white"
+        >
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <p className="mt-16 text-center text-xs leading-6 text-slate-400">
+      Note: The projects displayed above are demonstration website concepts
+      created to showcase KLYRO Digital Studio's design and development
+      capabilities. They are not representations of actual client businesses.
+    </p>
+
+  </div>
+</section>
 
       <section id="about" className="bg-white px-6 py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-14 md:grid-cols-2">
