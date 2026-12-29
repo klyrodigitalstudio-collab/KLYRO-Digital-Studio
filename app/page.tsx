@@ -1277,6 +1277,53 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
         </div>
       </section>
 
+
+
+      {/* FINAL CALL TO ACTION */}
+      <section id="contact-cta" className="relative overflow-hidden bg-[#101d35] px-6 py-24 text-white">
+        <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#26c6a0]/10 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-[#26c6a0]/10 blur-3xl" />
+
+        <div className="relative mx-auto max-w-4xl text-center">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#26c6a0]">
+            Your Next Step Starts Here
+          </p>
+
+          <h2 className="mt-5 text-3xl font-black leading-tight md:text-5xl">
+            Ready to Take Your Business to the Next Level?
+          </h2>
+
+          <p className="mx-auto mt-6 max-w-2xl leading-8 text-slate-300">
+            Let's build a stronger digital presence for your business.
+            Whether you need a professional website, social media management
+            or business automation, KLYRO is ready to help.
+          </p>
+
+          <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+            <a
+              href="https://wa.me/2349131927843"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-[#26c6a0] px-9 py-4 font-bold text-[#101d35] transition hover:bg-[#20b18e]"
+            >
+              Start Your Project on WhatsApp
+            </a>
+
+            <a
+              href="mailto:klyrodigitalstudio@gmail.com"
+              className="rounded-full border border-white/30 px-9 py-4 font-bold text-white transition hover:border-[#26c6a0] hover:text-[#26c6a0]"
+            >
+              Send Us an Email
+            </a>
+          </div>
+
+          <p className="mt-8 text-sm text-slate-400">
+            Build smarter. Grow faster. Build with KLYRO.
+          </p>
+        </div>
+      </section>
+
+
       {/* FREQUENTLY ASKED QUESTIONS */}
       <section id="faq" className="bg-[#f4f7fa] px-6 py-24 text-[#101d35]">
         <div className="mx-auto max-w-4xl">
