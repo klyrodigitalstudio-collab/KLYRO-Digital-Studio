@@ -92,31 +92,35 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
       </span>
     </a>
 
+
     {/* DESKTOP NAVIGATION */}
-    <div className="hidden items-center gap-7 text-sm font-semibold md:flex">
+    <div className="hidden items-center gap-5 text-xs font-semibold lg:flex">
       {[
         ["Services", "#services"],
-        ["Pricing", "#pricing"],
         ["Portfolio", "#portfolio"],
+        ["Pricing", "#pricing"],
         ["About", "#about"],
-        ["Process", "#process"],
+        ["Why KLYRO", "#why-choose-us"],
+        ["How It Works", "#how-it-works"],
+        ["FAQ", "#faq"],
       ].map(([name, link]) => (
         <a
           key={name}
           href={link}
-          className="transition hover:text-[#26a889]"
+          className="whitespace-nowrap transition hover:text-[#26a889]"
         >
           {name}
         </a>
       ))}
 
       <a
-        href="#contact"
-        className="rounded-full bg-[#101d35] px-6 py-3 text-white transition hover:bg-[#26a889]"
+        href="#contact-cta"
+        className="whitespace-nowrap rounded-full bg-[#101d35] px-5 py-3 text-white transition hover:bg-[#26a889]"
       >
         Let's Talk
       </a>
     </div>
+
 
     {/* MOBILE MENU BUTTON */}
     <button
@@ -136,7 +140,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
   {/* MOBILE DROPDOWN */}
   <div
     className={`overflow-hidden border-t border-slate-100 bg-white transition-all duration-300 md:hidden ${
-      menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+      menuOpen ? "max-h-[36rem] opacity-100" : "max-h-0 opacity-0"
     }`}
   >
     <div className="mx-auto flex max-w-7xl flex-col px-6 py-4">
