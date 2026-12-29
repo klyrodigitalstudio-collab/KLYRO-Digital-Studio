@@ -1105,6 +1105,89 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
       </a>
 
       
+      {/* HOW IT WORKS */}
+      <section id="how-it-works" className="bg-white px-6 py-24 text-[#101d35]">
+        <div className="mx-auto max-w-6xl">
+          <div className="text-center">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#26c6a0]">
+              Simple Process
+            </p>
+
+            <h2 className="mt-4 text-3xl font-black md:text-5xl">
+              How It Works
+            </h2>
+
+            <p className="mx-auto mt-5 max-w-2xl leading-7 text-[#526174]">
+              Getting your business online with KLYRO is simple.
+              We guide you through every step, from the first conversation
+              to the final launch.
+            </p>
+          </div>
+
+          <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                number: "01",
+                title: "Discovery",
+                description:
+                  "Tell us about your business, your goals and what you want your website to achieve.",
+                icon: "💬",
+              },
+              {
+                number: "02",
+                title: "Planning",
+                description:
+                  "We discuss your project requirements, design direction, features and pricing.",
+                icon: "📝",
+              },
+              {
+                number: "03",
+                title: "Development",
+                description:
+                  "We design and build your website with attention to quality, usability and responsiveness.",
+                icon: "💻",
+              },
+              {
+                number: "04",
+                title: "Review & Launch",
+                description:
+                  "We review the finished website with you, make agreed final adjustments and prepare it for launch.",
+                icon: "🚀",
+              },
+            ].map((step) => (
+              <div
+                key={step.number}
+                className="relative rounded-2xl border border-slate-200 bg-[#f4f7fa] p-7 transition hover:-translate-y-1 hover:shadow-lg"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-3xl">{step.icon}</span>
+                  <span className="text-sm font-black tracking-widest text-[#26c6a0]">
+                    {step.number}
+                  </span>
+                </div>
+
+                <h3 className="mt-7 text-xl font-bold">{step.title}</h3>
+
+                <p className="mt-3 text-sm leading-7 text-[#526174]">
+                  {step.description}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-14 text-center">
+            <a
+              href="https://wa.me/2349131927843"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex rounded-full bg-[#26c6a0] px-8 py-4 font-bold text-[#101d35] transition hover:bg-[#20b18e]"
+            >
+              Start Your Project
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* FREQUENTLY ASKED QUESTIONS */}
       <section id="faq" className="bg-[#f4f7fa] px-6 py-24 text-[#101d35]">
         <div className="mx-auto max-w-4xl">
