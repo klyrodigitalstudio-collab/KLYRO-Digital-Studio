@@ -1,4 +1,22 @@
 
+import type { Metadata } from "next";
+export const metadata: Metadata = {
+  title: "The Table Restaurant Demo | KLYRO Digital Studio",
+  description:
+    "Explore The Table, a modern restaurant website demo designed by KLYRO Digital Studio. Discover its menu, dining experience and WhatsApp reservation features.",
+  keywords: [
+    "restaurant website design",
+    "restaurant website demo",
+    "restaurant website Nigeria",
+    "KLYRO Digital Studio",
+  ],
+  openGraph: {
+    title: "The Table Restaurant Demo | KLYRO Digital Studio",
+    description:
+      "Explore a modern restaurant website concept designed by KLYRO Digital Studio.",
+    type: "website",
+  },
+};
 const restaurantWhatsApp = "2349131927843";
 
 const reservationMessage = encodeURIComponent(
