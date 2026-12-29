@@ -16,7 +16,10 @@ export default function StudentDashboard() {
   useEffect(() => {
     async function loadStudent() {
       const supabase = createClient();
-      const { data: { user }, error } = await supabase.auth.getUser();
+      const {
+        data: { user },
+        error,
+      } = await supabase.auth.getUser();
 
       if (error || !user) {
         router.replace("/klyro-pw/login");
@@ -50,7 +53,7 @@ export default function StudentDashboard() {
   if (loading) {
     return (
       <main className="flex min-h-screen items-center justify-center bg-[#f5f5f0] px-5">
-        <p className="text-center font-semibold text-[#102c24]">
+        <p className="font-semibold text-[#102c24]">
           Loading your dashboard...
         </p>
       </main>
@@ -58,38 +61,32 @@ export default function StudentDashboard() {
   }
 
   return (
-    <main className="min-h-screen w-full overflow-x-hidden bg-[#f5f5f0] text-[#252b30]">
-
+    <main className="min-h-screen w-full bg-[#f5f5f0] text-[#252b30]">
       {/* Navigation */}
-      <header className="w-full border-b border-[#e7e4dc] bg-white">
-        <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-          <Link
-            href="/klyro-pw"
-            className="shrink-0 text-xl font-black text-[#102c24] sm:text-2xl"
-          >
+      <header className="border-b border-[#e7e4dc] bg-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          <Link href="/klyro-pw" className="text-2xl font-black text-[#102c24]">
             KLYRO <span className="text-[#d6ad60]">PW</span>
           </Link>
 
           <button
             onClick={handleLogout}
             disabled={loggingOut}
-            className="shrink-0 rounded-xl border border-[#102c24] px-3 py-2 text-xs font-bold text-[#102c24] transition hover:bg-[#102c24] hover:text-white disabled:cursor-not-allowed disabled:opacity-60 sm:px-5 sm:text-sm"
+            className="rounded-xl border border-[#102c24] px-4 py-2 text-sm font-bold text-[#102c24] transition hover:bg-[#102c24] hover:text-white disabled:opacity-60"
           >
             {loggingOut ? "Signing out..." : "Sign out"}
           </button>
         </div>
       </header>
 
-      {/* Dashboard content */}
-      <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
-
-        {/* Welcome section */}
-        <section className="w-full rounded-3xl bg-[#102c24] p-6 text-white sm:p-8 lg:p-10">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#d6ad60] sm:text-sm">
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+        {/* Welcome */}
+        <section className="rounded-3xl bg-[#102c24] p-6 text-white sm:p-8 lg:p-10">
+          <p className="text-sm font-bold uppercase tracking-widest text-[#d6ad60]">
             Student workspace
           </p>
 
-          <h1 className="mt-4 break-words text-3xl font-black leading-tight sm:text-4xl lg:text-5xl">
+          <h1 className="mt-4 break-words text-3xl font-black sm:text-4xl lg:text-5xl">
             Welcome, {name}!
           </h1>
 
@@ -98,25 +95,22 @@ export default function StudentDashboard() {
             track of your activities with KLYRO PW.
           </p>
 
-          <p className="mt-5 break-all text-sm text-white/65">
-            {email}
-          </p>
+          <p className="mt-5 break-all text-sm text-white/65">{email}</p>
         </section>
 
-        {/* Workspace cards */}
-        <section className="mt-10 w-full">
+        {/* Workspace */}
+        <section className="mt-10">
           <h2 className="text-2xl font-black text-[#102c24] sm:text-3xl">
             Your workspace
           </h2>
 
-          <div className="mt-6 grid w-full grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-
+          <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {/* Research projects */}
-            <article className="min-w-0 rounded-2xl border border-[#e7e4dc] bg-white p-5 sm:p-6">
+            <article className="rounded-2xl border border-[#e7e4dc] bg-white p-6">
               <span className="text-3xl">📚</span>
 
               <h3 className="mt-4 text-lg font-bold text-[#102c24]">
-                Research projects
+                Research Projects
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-500">
@@ -124,65 +118,66 @@ export default function StudentDashboard() {
               </p>
 
               <Link
-               href="/klyro-pw/projects"
-               className="mt-5 inline-block text-sm font-bold text-[#9a7535] hover:underline"
-             >
-               Manage research projects →
-             </Link>
+                href="/klyro-pw/projects"
+                className="mt-5 inline-block text-sm font-bold text-[#9a7535] hover:underline"
+              >
+                Manage research projects →
+              </Link>
             </article>
 
-            {/* Service requests */}
-            <article className="min-w-0 rounded-2xl border border-[#e7e4dc] bg-white p-5 sm:p-6">
+            {/* Request a service */}
+            <article className="rounded-2xl border border-[#e7e4dc] bg-white p-6">
               <span className="text-3xl">📝</span>
 
-            
-               <Link
-                href="/klyro-pw/services"
-                className="mt-5 inline-block text-sm font-bold text-[#9a7535] hover:underline"
-               >
-                Request academic support →
-               </Link>
-              
+              <h3 className="mt-4 text-lg font-bold text-[#102c24]">
+                Request a Service
+              </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-500">
-                Request research guidance, data analysis or editing support.
+                Request research guidance, data analysis, editing or other
+                academic support.
               </p>
 
               <Link
-                href="/klyro-pw#services"
+                href="/klyro-pw/services"
                 className="mt-5 inline-block text-sm font-bold text-[#9a7535] hover:underline"
+              >
+                Request academic support →
+              </Link>
+
+              <Link
+                href="/klyro-pw#services"
+                className="mt-3 block text-sm font-bold text-[#9a7535] hover:underline"
               >
                 Explore services →
               </Link>
             </article>
 
             {/* Account information */}
-            <article className="min-w-0 rounded-2xl border border-[#e7e4dc] bg-white p-5 sm:p-6">
+            <article className="rounded-2xl border border-[#e7e4dc] bg-white p-6">
               <span className="text-3xl">👤</span>
 
               <h3 className="mt-4 text-lg font-bold text-[#102c24]">
-                Account information
+                Account Information
               </h3>
 
               <p className="mt-2 text-sm leading-6 text-slate-500">
-                Your registered student email address.
+                View your registered student email address.
               </p>
 
               <p className="mt-5 break-all text-sm font-semibold text-[#102c24]">
                 {email}
               </p>
             </article>
-
           </div>
         </section>
 
         {/* Footer */}
         <footer className="mt-12 border-t border-[#e7e4dc] py-6 text-center">
-          <p className="text-xs leading-6 text-slate-500 sm:text-sm">
+          <p className="text-sm text-slate-500">
             © {new Date().getFullYear()} KLYRO PW. Research. Learn. Excel.
           </p>
         </footer>
-
       </div>
     </main>
   );
