@@ -39,23 +39,33 @@ export const metadata: Metadata = {
   authors: [{ name: "KLYRO Digital Studio" }],
   creator: "KLYRO Digital Studio",
   publisher: "KLYRO Digital Studio",
+   
+openGraph: {
+  title: "KLYRO Digital Studio | Build Smarter. Grow Faster.",
+  description:
+    "Professional websites, social media management and smart digital solutions to help your business grow.",
+  url: "https://klyro-digital-studio.vercel.app",
+  siteName: "KLYRO Digital Studio",
+  locale: "en_NG",
+  type: "website",
+  images: [
+    {
+      url: "/klyro-social-preview.png",
+      width: 1200,
+      height: 630,
+      alt: "KLYRO Digital Studio - Build smarter. Grow faster.",
+    },
+  ],
+},
+ 
+twitter: {
+  card: "summary_large_image",
+  title: "KLYRO Digital Studio | Build Smarter. Grow Faster.",
+  description:
+    "Professional websites, social media management and smart digital solutions to help your business grow.",
+  images: ["/klyro-social-preview.png"],
+},
 
-  openGraph: {
-    title: "KLYRO Digital Studio | Build Smarter. Grow Faster.",
-    description:
-      "Professional websites, social media management and smart digital solutions to help your business grow.",
-    url: "https://klyro-digital-studio.vercel.app",
-    siteName: "KLYRO Digital Studio",
-    locale: "en_NG",
-    type: "website",
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "KLYRO Digital Studio | Build Smarter. Grow Faster.",
-    description:
-      "Build a stronger online presence with KLYRO Digital Studio.",
-  },
 
   robots: {
     index: true,
