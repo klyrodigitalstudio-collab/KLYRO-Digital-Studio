@@ -169,75 +169,105 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
     </div>
   </div>
 </header>
-      <section className="relative bg-[#101d35] px-6 py-24 text-white md:py-36">
-        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#26c6a0]/10 blur-3xl" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-16 md:grid-cols-2">
-          <div>
-            <span className="mb-8 inline-flex rounded-full border border-[#26c6a0]/40 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#26c6a0]">
-              Your Digital Growth Partner
+      
+<section className="relative overflow-hidden bg-[#101d35] px-6 py-24 text-white md:py-36">
+  <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#26c6a0]/10 blur-3xl" />
+  <div className="absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-[#26c6a0]/10 blur-3xl" />
+
+  <div className="relative mx-auto grid max-w-7xl items-center gap-16 md:grid-cols-2">
+    <div>
+      <span className="mb-8 inline-flex rounded-full border border-[#26c6a0]/40 bg-[#26c6a0]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#26c6a0]">
+        Your Digital Growth Partner
+      </span>
+
+      <h1 className="max-w-2xl text-5xl font-black leading-tight tracking-tight md:text-7xl">
+        Turn Your Business Ideas Into
+        <span className="block text-[#26c6a0]">Digital Success.</span>
+      </h1>
+
+      <p className="mt-7 max-w-xl text-lg leading-8 text-slate-300">
+        Want more customers and a stronger online presence?
+        KLYRO helps businesses grow with professional websites,
+        engaging social media management and smart business automation.
+      </p>
+
+      <div className="mt-10 flex flex-wrap gap-4">
+        <a
+          href="#contact"
+          className="rounded-full bg-[#26c6a0] px-8 py-4 font-bold text-[#101d35] transition hover:bg-white"
+        >
+          Get a Free Quote →
+        </a>
+
+        <a
+          href="#portfolio"
+          className="rounded-full border border-slate-500 px-8 py-4 font-semibold transition hover:border-[#26c6a0] hover:text-[#26c6a0]"
+        >
+          View Our Work
+        </a>
+      </div>
+
+      <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300">
+        <span>✓ Professional Design</span>
+        <span>✓ Mobile Friendly</span>
+        <span>✓ Customer Focused</span>
+      </div>
+
+      <p className="mt-8 text-sm text-slate-400">
+        Build smarter. Grow faster. Stand out online.
+      </p>
+    </div>
+
+    <div className="relative">
+      <div className="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-2xl backdrop-blur">
+        <div className="rounded-2xl bg-[#f4f7fa] p-6 text-[#101d35] md:p-9">
+          <div className="flex items-center justify-between border-b border-slate-200 pb-5">
+            <span className="font-extrabold tracking-tight">KLYRO STUDIO</span>
+            <span className="text-xs font-semibold text-[#159b7b]">
+              DIGITAL SOLUTIONS
+            </span>
+          </div>
+
+          <div className="py-12">
+            <span className="text-sm font-semibold uppercase tracking-widest text-[#159b7b]">
+              Your next chapter starts here
             </span>
 
-            <h1 className="max-w-2xl text-5xl font-black leading-tight tracking-tight md:text-7xl">
-              Build smarter.
-              <span className="block text-[#26c6a0]">Grow faster.</span>
-            </h1>
+            <h2 className="mt-4 text-4xl font-black leading-tight">
+              Your Business.
+              <br />
+              Your Vision.
+              <br />
+              Your Growth.
+            </h2>
 
-            <p className="mt-7 max-w-xl text-lg leading-8 text-slate-300">
-              We help businesses build a powerful online presence through
-              creative websites, engaging social media and smarter digital
-              solutions.
+            <p className="mt-4 leading-7 text-slate-500">
+              We create digital experiences that help your business
+              make a lasting impression and connect with customers.
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#contact" className="rounded-full bg-[#26c6a0] px-8 py-4 font-bold text-[#101d35] transition hover:bg-white">
-                Start a Project →
-              </a>
-              <a href="#services" className="rounded-full border border-slate-500 px-8 py-4 font-semibold transition hover:border-[#26c6a0] hover:text-[#26c6a0]">
-                Explore Services
-              </a>
-            </div>
-
-            <p className="mt-10 text-sm text-slate-400">
-              Digital creativity. Practical solutions. Real business growth.
-            </p>
+            <div className="mt-8 h-2 w-24 rounded-full bg-[#26c6a0]" />
           </div>
 
-          <div className="relative">
-            <div className="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-2xl backdrop-blur">
-              <div className="rounded-2xl bg-[#f4f7fa] p-6 text-[#101d35] md:p-9">
-                <div className="flex items-center justify-between border-b border-slate-200 pb-5">
-                  <span className="font-extrabold tracking-tight">KLYRO STUDIO</span>
-                  <span className="text-xs font-semibold text-[#159b7b]">DIGITAL SOLUTIONS</span>
-                </div>
-                <div className="py-12">
-                  <span className="text-sm font-semibold uppercase tracking-widest text-[#159b7b]">
-                    Think beyond ordinary
-                  </span>
-                  <h2 className="mt-4 text-4xl font-black leading-tight">
-                    Your business.
-                    <br />
-                    Your next level.
-                  </h2>
-                  <p className="mt-4 leading-7 text-slate-500">
-                    Creating digital experiences that make businesses stand out.
-                  </p>
-                  <div className="mt-8 h-2 w-24 rounded-full bg-[#26c6a0]" />
-                </div>
-                <div className="grid grid-cols-3 gap-3">
-                  {["DESIGN", "CREATE", "GROW"].map((item) => (
-                    <div key={item} className="rounded-xl bg-white p-3 text-center text-xs font-bold tracking-wider shadow-sm">
-                      {item}
-                    </div>
-                  ))}
-                </div>
+          <div className="grid grid-cols-3 gap-3">
+            {["DESIGN", "CREATE", "GROW"].map((item) => (
+              <div
+                key={item}
+                className="rounded-xl bg-white p-3 text-center text-xs font-bold tracking-wider shadow-sm"
+              >
+                {item}
               </div>
-            </div>
-            <div className="absolute -bottom-6 -left-6 rounded-2xl bg-[#26c6a0] p-5 font-bold text-[#101d35] shadow-xl">
-              Ideas into impact.
-            </div>
+            ))}
           </div>
         </div>
-      </section>
+      </div>
+
+      <div className="absolute -bottom-6 -left-6 rounded-2xl bg-[#26c6a0] p-5 font-bold text-[#101d35] shadow-xl">
+        Ideas into impact.
+      </div>
+    </div>
+  </div>
+</section>
 
       <section id="services" className="mx-auto max-w-7xl px-6 py-24">
         <div className="max-w-2xl">
