@@ -185,14 +185,16 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
       </span>
 
       <h1 className="max-w-2xl text-5xl font-black leading-tight tracking-tight md:text-7xl">
-        Turn Your Business Ideas Into
-        <span className="block text-[#26c6a0]">Digital Success.</span>
+         Website Design & Digital Solutions
+         <span className="block text-[#26c6a0]">
+          for Businesses in Nigeria.
+        </span>
       </h1>
 
       <p className="mt-7 max-w-xl text-lg leading-8 text-slate-300">
-        Want more customers and a stronger online presence?
-        KLYRO helps businesses grow with professional websites,
-        engaging social media management and smart business automation.
+         KLYRO Digital Studio helps businesses in Nigeria build a
+          strong online presence through professional website design,
+          social media management and business automation.
       </p>
 
       <div className="mt-10 flex flex-wrap gap-4">
