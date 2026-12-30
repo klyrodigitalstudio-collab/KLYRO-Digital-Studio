@@ -1,20 +1,43 @@
 
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "The Table Restaurant Demo | KLYRO Digital Studio",
+  title:
+    "Restaurant Website Design Demo in Nigeria | KLYRO Digital Studio",
+
   description:
-    "Explore The Table, a modern restaurant website demo designed by KLYRO Digital Studio. Discover its menu, dining experience and WhatsApp reservation features.",
+    "Explore a modern restaurant website design concept by KLYRO Digital Studio. See elegant layouts, digital menus and WhatsApp reservation features for restaurants in Nigeria.",
+
   keywords: [
-    "restaurant website design",
-    "restaurant website demo",
-    "restaurant website Nigeria",
+    "Restaurant Website Design Nigeria",
+    "Restaurant Website Development",
+    "Restaurant Website Design Demo",
+    "Restaurant Web Design",
+    "Restaurant Website with Online Reservations",
+    "Website Design for Restaurants",
     "KLYRO Digital Studio",
   ],
+
+  alternates: {
+    canonical: "/portfolio/restaurant",
+  },
+
   openGraph: {
-    title: "The Table Restaurant Demo | KLYRO Digital Studio",
+    title:
+      "Restaurant Website Design Demo | KLYRO Digital Studio",
+    description:
+      "Discover a modern restaurant website concept featuring an elegant design, digital menu and WhatsApp reservation functionality.",
+    url: "https://klyro-digital-studio.vercel.app/portfolio/restaurant",
+    siteName: "KLYRO Digital Studio",
+    locale: "en_NG",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Restaurant Website Design Demo | KLYRO Digital Studio",
     description:
       "Explore a modern restaurant website concept designed by KLYRO Digital Studio.",
-    type: "website",
   },
 };
 const restaurantWhatsApp = "2349131927843";
