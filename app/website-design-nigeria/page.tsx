@@ -366,7 +366,7 @@ export default function WebsiteDesignNigeria() {
       </section>
 
       <footer className="bg-white px-6 py-7 text-center text-sm text-slate-500">
-        © {new Date().getFullYear()} KLYRO Digital Studio. All rights reserved.
+        © 2027 KLYRO Digital Studio. All rights reserved.
         <a href="/" className="ml-2 font-semibold text-[#26a889]">
           Back to Home
         </a>
