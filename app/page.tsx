@@ -435,7 +435,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
             </p>
           </div>
           
-            <p className="mt-3 text-slate-300">Monthly management packages starting from ₦60,000.</p>
+            <p className="mt-3 text-slate-300">Monthly management packages starting from ₦50,000.</p>
             <a href="https://wa.me/2349131927843?text=Hello%20KLYRO,%20I%20want%20to%20know%20about%20social%20media%20management."
               target="_blank" rel="noopener noreferrer"
               className="mt-5 inline-block font-bold text-[#26c6a0] hover:text-white">
