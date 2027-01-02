@@ -80,9 +80,11 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
 
     {/* LOGO */}
     <a href="#" className="flex items-center gap-3" onClick={() => setMenuOpen(false)}>
-      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#101d35] text-xl font-black text-[#26c6a0]">
-        K
-      </span>
+     <img
+       src="icon.png"
+       alt="KLYRO Digital Studio"
+       className="h-11 w-11 rounded-x1 object-certain"
+    />
 
       <span className="text-lg font-extrabold tracking-tight">
         KLYRO<span className="text-[#26c6a0]">.</span>
