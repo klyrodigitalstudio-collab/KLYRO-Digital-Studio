@@ -330,7 +330,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
             <div className="rounded-3xl bg-white p-8 text-[#101d35]">
               <h3 className="text-xl font-extrabold">Starter Website</h3>
               <p className="mt-3 text-sm text-slate-500">For new and small businesses.</p>
-              <p className="mt-7 text-4xl font-black">₦75,000</p>
+              <p className="mt-7 text-4xl font-black">₦120,000</p>
               <p className="mt-2 text-sm text-slate-500">Starting price · Per project</p>
               <ul className="mt-8 space-y-4 text-sm">
                 <li>✓ Professional landing page</li>
@@ -351,7 +351,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
               </span>
               <h3 className="mt-7 text-xl font-extrabold">Business Website</h3>
               <p className="mt-3 text-sm text-slate-300">For growing businesses and brands.</p>
-              <p className="mt-7 text-4xl font-black">₦150,000</p>
+              <p className="mt-7 text-4xl font-black">₦250,000</p>
               <p className="mt-2 text-sm text-slate-400">Starting price · Per project</p>
               <ul className="mt-8 space-y-4 text-sm text-slate-200">
                 <li>✓ Multiple website pages</li>
@@ -370,7 +370,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
             <div className="rounded-3xl bg-white p-8 text-[#101d35]">
               <h3 className="text-xl font-extrabold">Growth Package</h3>
               <p className="mt-3 text-sm text-slate-500">For businesses seeking a stronger online presence.</p>
-              <p className="mt-7 text-4xl font-black">₦250,000</p>
+              <p className="mt-7 text-4xl font-black">₦400,000</p>
               <p className="mt-2 text-sm text-slate-500">Starting price · Per project</p>
               <ul className="mt-8 space-y-4 text-sm">
                 <li>✓ Business website</li>
@@ -410,9 +410,9 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
 
             <div className="mt-8 grid gap-5 md:grid-cols-3">
               {[
-                { name: "Starter Website", price: "₦15,000" },
-                { name: "Business Website", price: "₦25,000" },
-                { name: "Growth Package", price: "₦40,000" },
+                { name: "Starter Website", price: "₦20,000" },
+                { name: "Business Website", price: "₦35,000" },
+                { name: "Growth Package", price: "₦50,000" },
               ].map((plan) => (
                 <div
                   key={plan.name}
@@ -435,7 +435,7 @@ async function handleEnquiry(event: FormEvent<HTMLFormElement>) {
             </p>
           </div>
           
-            <p className="mt-3 text-slate-300">Monthly management packages starting from ₦40,000.</p>
+            <p className="mt-3 text-slate-300">Monthly management packages starting from ₦60,000.</p>
             <a href="https://wa.me/2349131927843?text=Hello%20KLYRO,%20I%20want%20to%20know%20about%20social%20media%20management."
               target="_blank" rel="noopener noreferrer"
               className="mt-5 inline-block font-bold text-[#26c6a0] hover:text-white">
